@@ -24,6 +24,10 @@ Exact single-source shortest-path solver for make.fun's **Shortest Path Blitz: F
 - **3,000 random stress cases, 0 mismatches** vs an independent naive per-query Dijkstra oracle (tiny nasty graphs, zero-heavy, huge-total chains, no-edges, repeated pairs), plus 600 more cases verified independently by the supervisor, 0 mismatches.
 - Hidden-shape synthetics, all matching an independent oracle: long chain 20k (weights 1e11–1e12, 495 answers > 2^53, max 9,511,523,616,895,012 exact), fan-out hub, 300 sources, ties 0/1/2, road grid, 50k repeated-pair queries, no-edges. Worst case ~0.20 s vs the 1.65 s cap.
 
+## Entry
+
+Title: **Packed-key heap Dijkstra per source, early stop + Dial buckets — p1 CPU ~135ms, ties 1.35x vs baseline, 3000 stress cases 0 mismatches**
+
 ## Run it
 
 ```sh
